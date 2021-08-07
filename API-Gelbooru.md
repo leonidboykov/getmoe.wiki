@@ -1,1 +1,0 @@
-Gelbooru API description
